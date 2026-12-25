@@ -1,6 +1,6 @@
 # TubeAtmos EQ for Android
 
-![Build APK](https://github.com/YOUR_USERNAME/TubeAtmos-EQ-Android/actions/workflows/build-apk.yml/badge.svg)
+![Build APK](https://github.com/shubhamvaddar-48/TubeAtmos-EQ-Android/actions/workflows/build-apk.yml/badge.svg)
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-9.0%2B%20(API%2028–34)-3DDC84?logo=android&logoColor=white)
 
