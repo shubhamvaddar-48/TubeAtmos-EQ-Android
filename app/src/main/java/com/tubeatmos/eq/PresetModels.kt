@@ -28,6 +28,7 @@ object PresetRepository {
         EqPreset("flat", "Flat (Studio)", floatArrayOf(0f, 0f, 0f, 0f, 0f, 0f, 0f, 0f, 0f, 0f), 0, 0, 0, 100),
         EqPreset("dolbyCinema", "Atmos Cinema", floatArrayOf(4.5f, 3.5f, 1.5f, 0f, -0.5f, -0.5f, 0.5f, 1.0f, 2.5f, 3.5f), 65, 25, 8, 100),
         EqPreset("spotifyBass", "Deep Bass", floatArrayOf(6.0f, 5.0f, 3.0f, 0.5f, -1.0f, -0.5f, 0f, 1.0f, 2.0f, 2.5f), 30, 45, 0, 100),
+        EqPreset("heavyBass", "Heavy Bass", floatArrayOf(12.0f, 11.0f, 4.0f, 0f, -0.5f, -0.5f, 0.5f, 1.0f, 2.5f, 3.5f), 65, 25, 8, 100),
         EqPreset("vocalPodcast", "Vocal / Podcast", floatArrayOf(-4.0f, -2.5f, -1.0f, 0f, 1.0f, 1.5f, 2.0f, 1.5f, 0.5f, -1.0f), 5, 0, 35, 105),
         EqPreset("electronic", "Electronic / EDM", floatArrayOf(5.0f, 4.0f, 1.5f, -1.0f, -1.0f, 0f, 0.5f, 2.0f, 3.5f, 4.0f), 55, 35, 5, 100),
         EqPreset("acoustic", "Acoustic", floatArrayOf(2.0f, 1.5f, 1.0f, 0.5f, 0.5f, 0.5f, 1.0f, 1.5f, 2.5f, 2.0f), 40, 10, 10, 100),
